@@ -1,4 +1,4 @@
-## Установка Java и Gradle в Ubuntu (взято из [статьи](http://www.aboutme.by/2012/11/java-gradle-ubuntu.html))
+## Java & Gradle в Ubuntu (взято из [статьи](http://www.aboutme.by/2012/11/java-gradle-ubuntu.html))
 
 ### Для установки Java, необходимо:
 1. Cкачать архив с JDK c сайта компании [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html);
