@@ -12,9 +12,14 @@
   * JAVA_HOME="/usr/local/java"
 5. Обновить конфигурацию: `source /etc/environment`
 6. Создать символические ссылки на файлы каталога: `sudo ln -sf /usr/local/java/bin/* /usr/bin/`
-7. Открываем новый терминал и тестируем:
-`java -version`
+7. Открываем новый терминал и тестируем: 
 
+> `java -version`
+```bash
+java version "1.7.0_09"
+Java(TM) SE Runtime Environment (build 1.7.0_09-b05)
+Java HotSpot(TM) Client VM (build 23.5-b02, mixed mode)
+```
 
 
 ### Для установки Gradle, необходимо:
@@ -39,7 +44,8 @@ sudo ln -sfn [путь_к_каталогу_с_необходимой_верси�
 
 Например: мне необходимо использовать, как текущую,  версию jdk1.7.0_04. вместо jdk1.7.0_09. Для этого необходимо скачать версию jdk1.7.0_04 и распаковать ее в /home/ilya/soft/jdk, а затем обновить символическую ссылку в /usr/local.
 
-Выведем текущую версию Java: `java -version`
+Выведем текущую версию Java: 
+> `java -version`
 ```bash
 java version "1.7.0_09"
 Java(TM) SE Runtime Environment (build 1.7.0_09-b05)
@@ -50,12 +56,15 @@ Java HotSpot(TM) Client VM (build 23.5-b02, mixed mode)
 
 `sudo ln -sfn ~/Soft/jdk/jdk1.7.0_04/ java`
 
-И снова выведем версию Java: `java -version`
+И снова выведем версию Java: 
+
+> `java -version`
 ```bash
 java version "1.7.0_04"
 Java(TM) SE Runtime Environment (build 1.7.0_04-b20)
 Java HotSpot(TM) Client VM (build 23.0-b21, mixed mode)
 ```
+
 Описанный выше метод, позволяет быстро установить Java и Gradle в Ubuntu, а так же позволяет гибко менять текущую используемую версию. Может использовать не только для установки Java и Gradle, но и для установки другого программного обеспечения.
 
 
